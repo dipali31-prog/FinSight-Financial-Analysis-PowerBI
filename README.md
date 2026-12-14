@@ -23,7 +23,12 @@ The goal of this project is to build an interactive, multi-page financial analyt
 ## Dashboard Preview
 - *Overview Analysis Page:* <img width="1345" height="697" alt="overview analysis dashboard" src="https://github.com/user-attachments/assets/35d8e261-75bf-4efd-b10e-cac118440ad1" />
 - *Transactions Drill-Down Page:* <img width="1352" height="710" alt="Transaction dashboard" src="https://github.com/user-attachments/assets/a105355e-4444-42c9-8257-a309f2e1896d" />
-- *Power BI File:* 
+- *Power BI File:* https://github.com/dipali31-prog/FinSight-Financial-Analysis-PowerBI/blob/main/Financial%20Analysis%20Dashboard.pbix
 
-
+## Project Insights
+- *Overall Performance (2025 View):* Processed *₹137.53M* in Total Amount (*+1.41% YoY) across **15K* Total Transactions (*-0.57% YoY), with an Average Transaction Value of *₹9.20K** (*+1.98% YoY), *₹216.94K** in Total Fees (*-0.17% YoY), and *₹39.04K** in Total Tax (*-0.26% YoY*).
+- *2026 Snapshot Comparison:* Selecting 2026 dynamically filters the dashboard to *₹45.32M* in Total Amount (*-1.18% YoY) across **5K* transactions (*-0.40% YoY), with an Average Transaction Value of *₹9.08K** (*-1.57% YoY), *₹75.44K** in Total Fees, and *₹13.57K* in Total Tax.
+- *Top Geographic Markets:* *Maharashtra* consistently led transaction volume (*₹27M* in 2025; *₹9.1M* in 2026), followed by *Karnataka* (*₹16M), **Gujarat* (*₹15M), **Tamil Nadu* (*₹14M), and **Uttar Pradesh* (*₹13M*).
+- *Customer Segment & Gender Split:* *Retail* was the largest customer segment (*₹71M), followed by **Premium* (*₹29M), **SME* (*₹23M), **Corporate* (*₹9M), and **Wealth* (*₹6M). Volume remained balanced between **Male* (*53.77%) and **Female* (*47.23%*) customers.
+- *Transaction Types & Operational Status:* High-value flows were led by *Card Payment, **Deposit, **Refund, **Transfer, and **Bill Payment, while status monitoring isolated **Failed* and *Pending* transactions alongside *Success* (68.45%) for operational follow-up.
 
