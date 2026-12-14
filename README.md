@@ -32,3 +32,4 @@ The goal of this project is to build an interactive, multi-page financial analyt
 - *Customer Segment & Gender Split:* *Retail* was the largest customer segment (*₹71M), followed by **Premium* (*₹29M), **SME* (*₹23M), **Corporate* (*₹9M), and **Wealth* (*₹6M). Volume remained balanced between **Male* (*53.77%) and **Female* (*47.23%*) customers.
 - *Transaction Types & Operational Status:* High-value flows were led by *Card Payment, **Deposit, **Refund, **Transfer, and **Bill Payment, while status monitoring isolated **Failed* and *Pending* transactions alongside *Success* (68.45%) for operational follow-up.
 
+GitHub: [https://github.com/dipali31-prog](https://github.com/dipali31-prog)
